@@ -111,10 +111,10 @@ The intended design is to keep sensitive operations protected by backend authori
 - [x] Define Models and Add Model Relationships
 - [x] Add Default Seeders to DB
 - [x] Configure Sanctum For Authentication and CORS 
-- [ ] Define API routes and resource controllers
-- [ ] Implement registration and login
-- [ ] Configure authentication and authorization middleware
-- [ ] Implement user profiles and account management
+- [x] Define API routes and resource controllers
+- [x] Implement registration and login
+- [x] Configure authentication and authorization middleware
+- [x] Implement user profiles and account management
 - [ ] Build product and category endpoints
 - [ ] Implement listing creation, updates, and status management
 - [ ] Add image upload handling
