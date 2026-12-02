@@ -22,6 +22,9 @@ return Application::configure(basePath: dirname(__DIR__))
              * ensuring that user sessions are managed correctly and securely.
          */
         $middleware->statefulApi();
+
+        // Apply rate limiting to API routes..
+        $middleware->api(append: [ 'throttle:60,1' ]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         //
