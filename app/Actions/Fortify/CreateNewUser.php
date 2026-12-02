@@ -59,6 +59,12 @@ class CreateNewUser implements CreatesNewUsers
 
         ])->validate();
 
+        $avatarPath = null;
+
+        if(isset($validated['avatar'])) {
+            $avatarPath = $validated['avatar']->store('avatars' , 'public'); 
+        }
+
         // Store the validated data in the database and return the created user instance
         return User::create([
             'first_name' => $validated['first_name'],
@@ -68,7 +74,7 @@ class CreateNewUser implements CreatesNewUsers
             'phone' => $validated['phone'],
             'university_id' => $validated['university_id'],
             'bio' => $validated['bio'] ?? null,
-            'avatar' => $validated['avatar'] ?? null,
+            'avatar' => $avatarPath,
             'password' => $validated['password'],
         ]);
     }
