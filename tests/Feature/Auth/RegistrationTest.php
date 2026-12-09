@@ -47,13 +47,16 @@ class RegistrationTest extends TestCase
             'password_confirmation' => 'CampusKart@123',
         ]);
 
+        // $response->ddHeaders();
+        // $response->ddSession();
+
         // Check that registration was successful.
         $response->assertSuccessful();
-
         $this->assertDatabaseHas('users', [
             'email' => 'jodi@example.com',
             'username' => 'jodi123',
         ]);
+
 
         // Check that the user was authenticated.
         $this->assertAuthenticated('web');

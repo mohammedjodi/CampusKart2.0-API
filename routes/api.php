@@ -8,6 +8,8 @@ use App\Http\Controllers\Api\ProfileController;
 
 
 Route::get('/user', function (Request $request) {
+    // $session-cookie = $request->cookie('campuskart-session');
+    // $xsrfToken = $request->cookie('XSRF-TOKEN');
 
     $user = $request->user()->load('university:id,name');
     if ($user->avatar) {
