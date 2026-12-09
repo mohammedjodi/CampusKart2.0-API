@@ -114,6 +114,7 @@ The intended design is to keep sensitive operations protected by backend authori
 - [x] Define API routes and resource controllers
 - [x] Implement registration and login
 - [x] Configure authentication and authorization middleware
+- [x] Test Authentication
 - [x] Implement user profiles and account management
 - [ ] Build product and category endpoints
 - [ ] Implement listing creation, updates, and status management
